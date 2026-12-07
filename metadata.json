@@ -1,0 +1,8 @@
+{
+  "name": "Smart ATS Analyzer",
+  "description": "AI-powered resume and job description matcher with ATS compatibility scoring, skill gap detection, bullet rewriting, and application analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
